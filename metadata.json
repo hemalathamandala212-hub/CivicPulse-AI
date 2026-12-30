@@ -1,0 +1,6 @@
+{
+  "name": "CivicPulse AI",
+  "description": "Urban Infrastructure Intelligence, Recurrence Detection & Predictive Prevention Platform. Don't just report city problems. Predict them. Prevent them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
